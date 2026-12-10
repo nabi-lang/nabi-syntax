@@ -2,6 +2,11 @@
 
 All notable changes to this package. Versions follow semver, independent of the Nabi toolchain.
 
+## 0.2.0 (2026-12-10)
+
+- Builds with the Nabi 0.2 series (`toolchain: "0.2"`). Projects on 0.1
+  keep resolving the 0.1 releases.
+
 ## 0.1.0 (unreleased)
 
 First release.

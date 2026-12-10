@@ -131,11 +131,11 @@ path = "tree-sitter/nabi"
 
 ```nabion
 Package {
-    deps: { "nabi-syntax": "0.1" },
+    deps: { "nabi-syntax": "0.2" },
 }
 ```
 
-Needs Nabi 0.1 or later.
+Needs Nabi 0.2 or later.
 
 ```nabi
 let html = nabi_syntax::highlight_nabi("let x: i32 = f\"{y:>8}\";");
